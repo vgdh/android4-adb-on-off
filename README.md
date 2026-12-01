@@ -41,6 +41,9 @@ this survives a reboot and `adb tcpip` does not.
 
 ## Install
 
+Grab `adb-toggle-<version>.apk` from [Releases](https://github.com/vgdh/android4-adb-on-off/releases/latest),
+or build it (see *Build*).
+
 ```sh
 adb install -r -f adb-toggle-<version>.apk
 ```
